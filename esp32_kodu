@@ -1,0 +1,15 @@
+void setup() {
+  Serial.begin(9600);
+  pinMode(2, OUTPUT);
+}
+
+void loop() {
+  if (Serial.available() > 0) {
+    char komut = Serial.read();
+    if (komut == '1') {
+      digitalWrite(2, HIGH);
+    } else if (komut == '0') {
+      digitalWrite(2, LOW);
+    }
+  }
+}
