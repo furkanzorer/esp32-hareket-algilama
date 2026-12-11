@@ -6,7 +6,6 @@ import webbrowser
 from datetime import datetime
 from tinydb import TinyDB
 
-# --- AYARLAR ---
 PORT = "COM6"
 BAUD = 9600
 ACILACAK_URL = "https://www.google.com"
